@@ -1,16 +1,29 @@
 ## Hi there 👋
 
-<!--
-**jayly202/jayly202** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a master's student in computer science with a strong interest in mathematics and quantitative research.
 
-Here are some ideas to get you started:
+- 🌱 Currently exploring quantitative finance, statistical modeling, and computational methods.
+- 🔭 Interested in mathematical problem solving, algorithm design, and open source development.
+- 👯 Open to collaborating on mathematics and computer science projects.
+- ⚡ Outside of coding, I enjoy hiking, photography, and solving puzzles.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Mathematical & Technical Interests
+
+- Combinatorics & Graph Theory
+- Probability Theory & Statistics
+- Linear Algebra & Optimization
+- Quantitative Finance & Research
+- Algorithms & Data Structures
+- Scientific Computing
+
+### Languages & Tools
+
+- **Programming:** Python, Java, C, R
+- **Mathematical Computing:** NumPy, SymPy
+- **Development Tools:** Git, GitHub, VS Code, Jupyter
+- **Technical Writing:** LaTeX, Markdown
+
+### Open Source Activity
+
+- [SymPy](https://github.com/sympy/sympy/pull/31772) | HadamardPower differentiation
+- [Nand2Tetris](https://github.com/nand2tetris/projects/pull/17) | Correction of official test files
