@@ -22,8 +22,3 @@ I'm a master's student in computer science with a strong interest in mathematics
 - **Mathematical Computing:** NumPy, SymPy
 - **Development Tools:** Git, GitHub, VS Code, Jupyter
 - **Technical Writing:** LaTeX, Markdown
-
-### Open Source Activity
-
-- [SymPy](https://github.com/sympy/sympy/pull/31772) | HadamardPower differentiation
-- [Nand2Tetris](https://github.com/nand2tetris/projects/pull/17) | Correction of official test files
